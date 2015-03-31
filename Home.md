@@ -1,5 +1,3 @@
-# Inicio
-
 ### Bienvenido al proyecto bestnid!
 
 Bestnid es considerado un remate, pero un tanto particular. En Bestnid el bien subastado no se adjudica al
