@@ -32,7 +32,7 @@ Boceto del proceso de ofertar en una subasta.
 En esta entrevista, se pudieron profundizar ciertos aspector que quedaron pendientes anteriormente. De esta manera se logró obtener la información suficiente como para tener una idea más precisa acerca de detalles del sistema.
     Si bién han quedado ciertos detalles pendientes tales como cuestiones de diseño e implementación más específicas del sistema, pero podemos concluir en que poseemos los datos necesarios para concluir las primeras etapas de desarrollo del proyecto.
 
-#### Especificación de Requerimientos del Sistema (ERS o SRS en inglés) - 20/04/2015
+#### Especificación de Requerimientos del Sistema (ERS o SRS en inglés) - 06/04/2015
 Luego de reunir todos los requerimientos, procedemos a realizar el documento de especificación de los requerimientos en el cual se proporcionará información detallada acerca de los mismos
 
 #### Diagrama de Entidad Relación (DER) - 20/04/2015
