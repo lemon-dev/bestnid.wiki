@@ -46,5 +46,14 @@ Boceto del proceso de ofertar en una subasta.
     Si bién han quedado ciertos detalles pendientes tales como cuestiones de diseño e implementación más específicas del sistema, pero podemos concluir en que poseemos los datos necesarios para concluir las primeras etapas de desarrollo del proyecto.
 
 
+#### Diagrama de Entidad Relación - 20/04/2015
+
+    Luego de evaluar con el cliente el modelado de los datos (y sus relaciones), llegamos al modelo de mostrado a continuación:
+
+#### Historias de Usuario
+
+    Las historias representan las funcionalidades a desarrollar para el sistema, como por ejemplo "Como usuario deseo poder registrarme para realizar subastas, y ofertas a subastas".
+Estas fueron extraídas de las entrevistas con los clientes y de pedidos explícitos de parte de los mismos, donde surgieron dudas con respecto al manejo de los usuarios y usuario administradores, lógicas del negocio, entre otras cosas. Que pudieron ser resueltas, y fueron definidas en el sitio de manejo de Historias de Usuario con el cuál nos manejaremos en el equipo durante la etapa de desarrollo, [www.pivotaltracker.com](www.pivotaltracker.com).
+
 
 
