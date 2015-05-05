@@ -1,5 +1,9 @@
 ### Etapa de Elicitación de Requerimientos
 
+
+***
+
+
 #### Primera entrevista - 17/03/2015
 Concurrimos a la primera entrevista con nomás conocimiento de la aplicación que tenía en mente el cliente que los requerimientos que se muestran en el párrafo anterior.
     Si bien quedaron algunos aspectos sin cubrir, la entrevista cumplió las expectativas para una primera cita, la misma se produjo en un buen clima y el cliente se mostró dispuesto a responder todas inquietudes.
