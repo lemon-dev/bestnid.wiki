@@ -43,14 +43,15 @@ En esta entrevista, se pudieron profundizar ciertos aspector que quedaron pendie
     Si bién han quedado ciertos detalles pendientes tales como cuestiones de diseño e implementación más específicas del sistema, pero podemos concluir en que poseemos los datos necesarios para concluir las primeras etapas de desarrollo del proyecto.
 
 #### Especificación de Requerimientos del Sistema (ERS o SRS en inglés) - 20/04/2015
-Documento que especifica detalladamente los requerimientos captados en las entrevistas.
+Luego de reunir todos los requerimientos, procedemos a realizar el documento de especificación de los requerimientos en el cual se proporcionará información detallada acerca de los mismos
 
 #### Diagrama de Entidad Relación (DER) - 20/04/2015
 Luego de evaluar con el cliente el modelado de los datos (y sus relaciones), llegamos al modelo de mostrado a continuación:
 
-#### Historias de Usuario - 20/04/2015
+#### Historias de Usuario (Pila de Producto) - 20/04/2015
 Las historias representan las funcionalidades a desarrollar para el sistema, como por ejemplo "Como usuario deseo poder registrarme para realizar subastas, y ofertas a subastas". Estas fueron extraídas de las entrevistas con los clientes y de pedidos explícitos de parte de los mismos, donde surgieron dudas con respecto al manejo de los usuarios y usuario administradores, lógicas del negocio, entre otras cosas. Que pudieron ser resueltas, y fueron definidas en el sitio de manejo de Historias de Usuario con el cuál nos manejaremos en el equipo durante la etapa de desarrollo, [www.pivotaltracker.com](www.pivotaltracker.com).
-
+En el sitio las historias de usuario son organizadas siguiendo el metodología iterativa e incremental de proceso de Scrum, poseyendo un Product Backlog, Sprint Backlog, así como otros más especificos del sistema.
+Recomendamos el sitio para manejar proyectos con modelos de proceso de este estilo.
 
 
 
