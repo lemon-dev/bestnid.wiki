@@ -11,13 +11,11 @@ producto, y el subastador elegirá un ganador.
 ### Etapa de Elicitación de Requerimientos
 
 #### Primera entrevista - 17/03/2015
-
-    Concurrimos a la primera entrevista con nomás conocimiento de la aplicación que tenía en mente el cliente que los requerimientos que se muestran en el párrafo anterior.
+Concurrimos a la primera entrevista con nomás conocimiento de la aplicación que tenía en mente el cliente que los requerimientos que se muestran en el párrafo anterior.
     Si bien quedaron algunos aspectos sin cubrir, la entrevista cumplió las expectativas para una primera cita, la misma se produjo en un buen clima y el cliente se mostró dispuesto a responder todas inquietudes.
     Como resultado se pudo obtener una vista de la especificación general del sistema, y un pie para ahondar en aspectos más concretos y particulares en el próximo encuentro.
 
 #### Reunión de equipo - 28/03/2015
-
 Luego de haber concluido con la primera entrevista, decidimos juntarnos para empezar a bosquejar los primeros modelos de las funcionalidades principales de la aplicación, con los resultados que se ven a continuación:
 
 ![paginainiciointerfaces](https://cloud.githubusercontent.com/assets/11562125/7000107/f5f52744-dbf0-11e4-8814-2587c368defc.jpg)
@@ -41,19 +39,15 @@ Boceto del proceso de ofertar en una subasta.
 
 
 #### Segunda entrevista - 31/03/2015
-    
-    En esta entrevista, se pudieron profundizar ciertos aspector que quedaron pendientes anteriormente. De esta manera se logró obtener la información suficiente como para tener una idea más precisa acerca de detalles del sistema.
+En esta entrevista, se pudieron profundizar ciertos aspector que quedaron pendientes anteriormente. De esta manera se logró obtener la información suficiente como para tener una idea más precisa acerca de detalles del sistema.
     Si bién han quedado ciertos detalles pendientes tales como cuestiones de diseño e implementación más específicas del sistema, pero podemos concluir en que poseemos los datos necesarios para concluir las primeras etapas de desarrollo del proyecto.
 
 
 #### Diagrama de Entidad Relación - 20/04/2015
-
-    Luego de evaluar con el cliente el modelado de los datos (y sus relaciones), llegamos al modelo de mostrado a continuación:
+Luego de evaluar con el cliente el modelado de los datos (y sus relaciones), llegamos al modelo de mostrado a continuación:
 
 #### Historias de Usuario
-
-    Las historias representan las funcionalidades a desarrollar para el sistema, como por ejemplo "Como usuario deseo poder registrarme para realizar subastas, y ofertas a subastas".
-Estas fueron extraídas de las entrevistas con los clientes y de pedidos explícitos de parte de los mismos, donde surgieron dudas con respecto al manejo de los usuarios y usuario administradores, lógicas del negocio, entre otras cosas. Que pudieron ser resueltas, y fueron definidas en el sitio de manejo de Historias de Usuario con el cuál nos manejaremos en el equipo durante la etapa de desarrollo, [www.pivotaltracker.com](www.pivotaltracker.com).
+Las historias representan las funcionalidades a desarrollar para el sistema, como por ejemplo "Como usuario deseo poder registrarme para realizar subastas, y ofertas a subastas". Estas fueron extraídas de las entrevistas con los clientes y de pedidos explícitos de parte de los mismos, donde surgieron dudas con respecto al manejo de los usuarios y usuario administradores, lógicas del negocio, entre otras cosas. Que pudieron ser resueltas, y fueron definidas en el sitio de manejo de Historias de Usuario con el cuál nos manejaremos en el equipo durante la etapa de desarrollo, [www.pivotaltracker.com](www.pivotaltracker.com).
 
 
 
