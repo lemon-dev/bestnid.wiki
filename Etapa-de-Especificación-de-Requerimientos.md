@@ -47,3 +47,6 @@ Recomendamos el sitio para manejar proyectos con modelos de proceso de este esti
 
 #### Videoconferencia de equipo - 11/05/2015
 En el día de la fecha hemos realizado una videoconferencia para discutir acerca de los posibles riegos del proyecto, asignándole a estos una probabilidad y un impacto estimativos. Ademas se ha actualizado la pila de producto agregando nuevas historias de usuario. También se ha debatido acerca de las diferentes opciones que se tendrán en cuenta a la hora de desarrollar la interfaz de usuario .
+
+#### Reunión de grupo - 14/05/2015
+En el día de la fecha el equipo se reunión para hacer la evaluación sobre el tratamiento de los riesgos discutidos en la anterior reunión. Asignadóle una estrategia de mitigación y de contingencia a cada uno.
