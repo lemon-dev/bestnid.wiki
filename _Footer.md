@@ -1,1 +1,1 @@
-Lemon-dev™ enterprises® - www.bestnid-dev.esy.es
+Lemon-dev™ enterprises® - bestnid-dev.esy.es
